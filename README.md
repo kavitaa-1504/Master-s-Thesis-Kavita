@@ -66,7 +66,6 @@ These include:
 - Implicit sentiment  
 - Contextual ambiguity  
 
-> ⚠️ *Ambiguity Frontier — the boundary of irreducible linguistic uncertainty in sentiment classification*
 
 ---
 
